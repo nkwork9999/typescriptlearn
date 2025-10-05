@@ -1,7 +1,7 @@
 // components.tsx - All components
 
 import React from "react";
-import { Lesson } from "./content";
+import { Lesson } from "./data";
 
 // Navigation bar
 interface NavbarProps {
